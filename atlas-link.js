@@ -1,0 +1,1 @@
+const u=new URL('./index.html',location.href);u.search=location.search;u.hash=location.hash||'#map';location.replace(u.href);
